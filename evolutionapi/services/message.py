@@ -33,6 +33,7 @@ class MessageService:
             'mimetype': (None, message.mimetype, 'text/plain'),
             'caption': (None, message.caption, 'text/plain'),
             'fileName': (None, message.fileName, 'text/plain'),
+            'media': (None, message.media, 'text/plain')
         }
         
         # Adicionar delay apenas se existir
